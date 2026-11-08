@@ -877,3 +877,5 @@ main:has(> .landing) {
 .ctl-range { flex: 1; min-width: 0; height: 24px; accent-color: var(--red); }
 .ctl-time { font-family: var(--mono); font-size: 0.85rem; white-space: nowrap; }
 .ctl + .timeline { margin-top: 14px; }
+
+.editor > .panel.local-note { padding: 16px 24px; font-family: var(--hand); font-size: 1.3rem; line-height: 1.25; }
