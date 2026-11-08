@@ -845,3 +845,35 @@ main:has(> .landing) {
 .dl-label { margin-right: 4px; font-family: var(--hand); font-size: 1.35rem; line-height: 1; }
 .dl-bar .btn-link.main { background: var(--red); color: var(--paper-hi); }
 .dl-bar .btn-link.main:hover { background: #bd3a21; }
+
+/* preview: the window you are hearing expands */
+.players { transition: grid-template-columns 0.65s cubic-bezier(0.65, 0, 0.35, 1); }
+.players.focus-original { grid-template-columns: 2.1fr 1fr; align-items: center; }
+.players.focus-dub { grid-template-columns: 1fr 2.1fr; align-items: center; }
+@media (max-width: 760px) {
+  .players.focus-original, .players.focus-dub { grid-template-columns: minmax(0, 1fr); }
+}
+
+.pane { transition: opacity 0.4s, filter 0.4s; }
+.players[class*="focus-"] .pane.off { opacity: 0.8; filter: saturate(0.75); }
+.players[class*="focus-"] .pane.off:hover { opacity: 1; filter: none; }
+
+/* "Hearing" tag on the window that has the sound */
+.hearing {
+  display: inline-block; margin-left: 10px; padding: 0 8px; vertical-align: middle; transform: rotate(-3deg);
+  border: 1.5px solid var(--red); border-radius: 3px; color: var(--red);
+  font-family: var(--mono); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.hearing::before { content: "● "; }
+@media (prefers-reduced-motion: no-preference) {
+  .hearing::before { animation: hear-dot 1.2s ease-in-out infinite alternate; }
+}
+@keyframes hear-dot { to { opacity: 0.25; } }
+
+/* shared controls: the video no longer has its own, so these work whichever window is expanded */
+.pane:first-child .subtitle { bottom: 8%; }
+.ctl { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
+.ctl-play { min-width: 88px; padding: 6px 14px; }
+.ctl-range { flex: 1; min-width: 0; height: 24px; accent-color: var(--red); }
+.ctl-time { font-family: var(--mono); font-size: 0.85rem; white-space: nowrap; }
+.ctl + .timeline { margin-top: 14px; }
