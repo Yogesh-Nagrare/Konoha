@@ -23,7 +23,7 @@ export default function App() {
     <div className="app">
       <Doodles back={route.page === "project"} />
       <header className="topbar">
-        <a href="#/welcome" className="brand">Reach Studio</a>
+        <a href="#/welcome" className="brand">Konoha</a>
         <span className="tagline">Dub videos into Indian languages</span>
         {route.page !== "project" && (
           <a className="stamp-credit" href="https://gnani.ai" target="_blank" rel="noreferrer">

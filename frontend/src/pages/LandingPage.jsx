@@ -83,7 +83,7 @@ export default function LandingPage() {
           <p className="lp-eyebrow">Video dubbing · Indian languages</p>
           <h1>Say it once.<br />Let it speak <em>their</em> language.</h1>
           <p className="lp-lede">
-            Reach Studio dubs a video into Indian languages. It transcribes the speech, rewrites each line to fit its time slot,
+            Konoha dubs a video into Indian languages. It transcribes the speech, rewrites each line to fit its time slot,
             speaks it in a natural voice, and scores every line so you know exactly what to check.
           </p>
           <div className="lp-actions">
