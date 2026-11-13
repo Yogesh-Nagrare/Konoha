@@ -8,7 +8,7 @@ Built solo for Gnani.ai's Great Indian AI Internship Challenge.
 |---|---|
 | Live app | _https://konoha-omega.vercel.app/#/welcome_ |
 | Demo video | _https://drive.google.com/file/d/13NfY2Z6ChnRSYU-NqOKxDOf4yXVTJV44/view?usp=sharing_ |
-| API health check | _https://konoha-c49k.onrender.com_`/api/health` |
+| API health check | _https://konoha-c49k.onrender.com/api/health_ |
 
 > **About the live app.** It runs on free hosting that sleeps after about 15 minutes without traffic and **clears uploaded files whenever it restarts**. Open it a minute before trying it. Projects whose files were cleared show as *Expired*, and you upload the video again.
 
